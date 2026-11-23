@@ -1,57 +1,57 @@
 {
   "model_type": "ranker_v6",
-  "train_samples": 82600,
-  "cal_samples": 17700,
-  "test_samples": 17700,
+  "train_samples": 83060,
+  "cal_samples": 17799,
+  "test_samples": 17799,
   "feature_count": 35,
   "calibration": "isotonic_regression",
   "odds_weighted_gain": true,
   "global_val_metrics": {
-    "ndcg_1": 0.5076,
-    "ndcg_3": 0.5017,
-    "top1_accuracy": 0.328,
-    "top3_accuracy": 0.5768
+    "ndcg_1": 0.5108,
+    "ndcg_3": 0.505,
+    "top1_accuracy": 0.3331,
+    "top3_accuracy": 0.5968
   },
   "global_test_metrics": {
-    "brier_raw": 0.066555,
-    "brier_calibrated": 0.063691,
-    "ece_raw": 0.0163,
-    "ece_calibrated": 0.0214,
-    "ndcg_1": 0.4986,
-    "ndcg_3": 0.4993,
-    "top1_accuracy": 0.3303,
-    "top3_accuracy": 0.5791
+    "brier_raw": 0.067052,
+    "brier_calibrated": 0.0648,
+    "ece_raw": 0.0113,
+    "ece_calibrated": 0.0262,
+    "ndcg_1": 0.4941,
+    "ndcg_3": 0.493,
+    "top1_accuracy": 0.328,
+    "top3_accuracy": 0.5684
   },
   "category_metrics": {
     "turf_sprint": {
-      "ndcg_1": 0.3976,
-      "ndcg_3": 0.4432,
-      "top1_accuracy": 0.2376,
-      "top3_accuracy": 0.5168
+      "ndcg_1": 0.4045,
+      "ndcg_3": 0.4462,
+      "top1_accuracy": 0.2454,
+      "top3_accuracy": 0.5179
     },
     "dirt_short": {
-      "ndcg_1": 0.3976,
-      "ndcg_3": 0.4432,
-      "top1_accuracy": 0.2376,
-      "top3_accuracy": 0.5168
+      "ndcg_1": 0.4045,
+      "ndcg_3": 0.4462,
+      "top1_accuracy": 0.2454,
+      "top3_accuracy": 0.5179
     },
     "dirt_long": {
-      "ndcg_1": 0.3976,
-      "ndcg_3": 0.4432,
-      "top1_accuracy": 0.2376,
-      "top3_accuracy": 0.5168
+      "ndcg_1": 0.4045,
+      "ndcg_3": 0.4462,
+      "top1_accuracy": 0.2454,
+      "top3_accuracy": 0.5179
     },
     "turf_long": {
-      "ndcg_1": 0.5076,
-      "ndcg_3": 0.5017,
-      "top1_accuracy": 0.328,
-      "top3_accuracy": 0.5768
+      "ndcg_1": 0.5108,
+      "ndcg_3": 0.505,
+      "top1_accuracy": 0.3331,
+      "top3_accuracy": 0.5968
     },
     "turf_mile": {
-      "ndcg_1": 0.5085,
-      "ndcg_3": 0.5476,
-      "top1_accuracy": 0.332,
-      "top3_accuracy": 0.6456
+      "ndcg_1": 0.5048,
+      "ndcg_3": 0.5459,
+      "top1_accuracy": 0.3267,
+      "top3_accuracy": 0.6526
     }
   },
   "categories_trained": [
@@ -63,41 +63,41 @@
   ],
   "catboost": {
     "global_val_metrics": {
-      "ndcg_1": 0.5253,
-      "ndcg_3": 0.5566,
-      "top1_accuracy": 0.3472,
-      "top3_accuracy": 0.6584
+      "ndcg_1": 0.5201,
+      "ndcg_3": 0.5563,
+      "top1_accuracy": 0.3434,
+      "top3_accuracy": 0.659
     },
     "category_metrics": {
       "turf_sprint": {
-        "ndcg_1": 0.4303,
-        "ndcg_3": 0.4712,
-        "top1_accuracy": 0.2712,
-        "top3_accuracy": 0.5544
+        "ndcg_1": 0.4353,
+        "ndcg_3": 0.4721,
+        "top1_accuracy": 0.2765,
+        "top3_accuracy": 0.5514
       },
       "dirt_short": {
-        "ndcg_1": 0.4303,
-        "ndcg_3": 0.4712,
-        "top1_accuracy": 0.2712,
-        "top3_accuracy": 0.5544
+        "ndcg_1": 0.4353,
+        "ndcg_3": 0.4721,
+        "top1_accuracy": 0.2765,
+        "top3_accuracy": 0.5514
       },
       "dirt_long": {
-        "ndcg_1": 0.4303,
-        "ndcg_3": 0.4712,
-        "top1_accuracy": 0.2712,
-        "top3_accuracy": 0.5544
+        "ndcg_1": 0.4353,
+        "ndcg_3": 0.4721,
+        "top1_accuracy": 0.2765,
+        "top3_accuracy": 0.5514
       },
       "turf_long": {
-        "ndcg_1": 0.5253,
-        "ndcg_3": 0.5566,
-        "top1_accuracy": 0.3472,
-        "top3_accuracy": 0.6584
+        "ndcg_1": 0.5201,
+        "ndcg_3": 0.5563,
+        "top1_accuracy": 0.3434,
+        "top3_accuracy": 0.659
       },
       "turf_mile": {
-        "ndcg_1": 0.5235,
-        "ndcg_3": 0.5558,
-        "top1_accuracy": 0.3456,
-        "top3_accuracy": 0.6544
+        "ndcg_1": 0.5234,
+        "ndcg_3": 0.5536,
+        "top1_accuracy": 0.3466,
+        "top3_accuracy": 0.6542
       }
     },
     "categories_trained": [
