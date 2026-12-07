@@ -1,57 +1,57 @@
 {
   "model_type": "ranker_v6",
-  "train_samples": 83060,
-  "cal_samples": 17799,
-  "test_samples": 17799,
+  "train_samples": 84548,
+  "cal_samples": 18117,
+  "test_samples": 18118,
   "feature_count": 35,
   "calibration": "isotonic_regression",
   "odds_weighted_gain": true,
   "global_val_metrics": {
-    "ndcg_1": 0.5108,
-    "ndcg_3": 0.505,
-    "top1_accuracy": 0.3331,
-    "top3_accuracy": 0.5968
+    "ndcg_1": 0.5057,
+    "ndcg_3": 0.4988,
+    "top1_accuracy": 0.3239,
+    "top3_accuracy": 0.5751
   },
   "global_test_metrics": {
-    "brier_raw": 0.067052,
-    "brier_calibrated": 0.0648,
-    "ece_raw": 0.0113,
-    "ece_calibrated": 0.0262,
-    "ndcg_1": 0.4941,
-    "ndcg_3": 0.493,
-    "top1_accuracy": 0.328,
-    "top3_accuracy": 0.5684
+    "brier_raw": 0.06681,
+    "brier_calibrated": 0.063997,
+    "ece_raw": 0.0182,
+    "ece_calibrated": 0.018,
+    "ndcg_1": 0.4852,
+    "ndcg_3": 0.4886,
+    "top1_accuracy": 0.3191,
+    "top3_accuracy": 0.5798
   },
   "category_metrics": {
     "turf_sprint": {
-      "ndcg_1": 0.4045,
-      "ndcg_3": 0.4462,
-      "top1_accuracy": 0.2454,
-      "top3_accuracy": 0.5179
+      "ndcg_1": 0.4223,
+      "ndcg_3": 0.4655,
+      "top1_accuracy": 0.2637,
+      "top3_accuracy": 0.5321
     },
     "dirt_short": {
-      "ndcg_1": 0.4045,
-      "ndcg_3": 0.4462,
-      "top1_accuracy": 0.2454,
-      "top3_accuracy": 0.5179
+      "ndcg_1": 0.4223,
+      "ndcg_3": 0.4655,
+      "top1_accuracy": 0.2637,
+      "top3_accuracy": 0.5321
     },
     "dirt_long": {
-      "ndcg_1": 0.4045,
-      "ndcg_3": 0.4462,
-      "top1_accuracy": 0.2454,
-      "top3_accuracy": 0.5179
+      "ndcg_1": 0.4223,
+      "ndcg_3": 0.4655,
+      "top1_accuracy": 0.2637,
+      "top3_accuracy": 0.5321
     },
     "turf_long": {
-      "ndcg_1": 0.5108,
-      "ndcg_3": 0.505,
-      "top1_accuracy": 0.3331,
-      "top3_accuracy": 0.5968
+      "ndcg_1": 0.5057,
+      "ndcg_3": 0.4988,
+      "top1_accuracy": 0.3239,
+      "top3_accuracy": 0.5751
     },
     "turf_mile": {
-      "ndcg_1": 0.5048,
-      "ndcg_3": 0.5459,
-      "top1_accuracy": 0.3267,
-      "top3_accuracy": 0.6526
+      "ndcg_1": 0.5104,
+      "ndcg_3": 0.5507,
+      "top1_accuracy": 0.3286,
+      "top3_accuracy": 0.6487
     }
   },
   "categories_trained": [
@@ -63,41 +63,41 @@
   ],
   "catboost": {
     "global_val_metrics": {
-      "ndcg_1": 0.5201,
-      "ndcg_3": 0.5563,
-      "top1_accuracy": 0.3434,
-      "top3_accuracy": 0.659
+      "ndcg_1": 0.5215,
+      "ndcg_3": 0.559,
+      "top1_accuracy": 0.3412,
+      "top3_accuracy": 0.6565
     },
     "category_metrics": {
       "turf_sprint": {
-        "ndcg_1": 0.4353,
-        "ndcg_3": 0.4721,
-        "top1_accuracy": 0.2765,
-        "top3_accuracy": 0.5514
+        "ndcg_1": 0.4403,
+        "ndcg_3": 0.4748,
+        "top1_accuracy": 0.2715,
+        "top3_accuracy": 0.5524
       },
       "dirt_short": {
-        "ndcg_1": 0.4353,
-        "ndcg_3": 0.4721,
-        "top1_accuracy": 0.2765,
-        "top3_accuracy": 0.5514
+        "ndcg_1": 0.4403,
+        "ndcg_3": 0.4748,
+        "top1_accuracy": 0.2715,
+        "top3_accuracy": 0.5524
       },
       "dirt_long": {
-        "ndcg_1": 0.4353,
-        "ndcg_3": 0.4721,
-        "top1_accuracy": 0.2765,
-        "top3_accuracy": 0.5514
+        "ndcg_1": 0.4403,
+        "ndcg_3": 0.4748,
+        "top1_accuracy": 0.2715,
+        "top3_accuracy": 0.5524
       },
       "turf_long": {
-        "ndcg_1": 0.5201,
-        "ndcg_3": 0.5563,
-        "top1_accuracy": 0.3434,
-        "top3_accuracy": 0.659
+        "ndcg_1": 0.5215,
+        "ndcg_3": 0.559,
+        "top1_accuracy": 0.3412,
+        "top3_accuracy": 0.6565
       },
       "turf_mile": {
-        "ndcg_1": 0.5234,
-        "ndcg_3": 0.5536,
-        "top1_accuracy": 0.3466,
-        "top3_accuracy": 0.6542
+        "ndcg_1": 0.5245,
+        "ndcg_3": 0.5599,
+        "top1_accuracy": 0.3412,
+        "top3_accuracy": 0.6588
       }
     },
     "categories_trained": [
@@ -108,28 +108,28 @@
       "turf_mile"
     ],
     "ensemble_weights": {
-      "xgb": 0.0,
-      "catboost": 1.0,
+      "xgb": 0.4,
+      "catboost": 0.6,
       "per_category": {
         "turf_sprint": {
-          "xgb": 0.0,
-          "catboost": 1.0
+          "xgb": 0.4,
+          "catboost": 0.6
         },
         "dirt_short": {
-          "xgb": 0.0,
-          "catboost": 1.0
+          "xgb": 0.4,
+          "catboost": 0.6
         },
         "dirt_long": {
-          "xgb": 0.0,
-          "catboost": 1.0
+          "xgb": 0.4,
+          "catboost": 0.6
         },
         "turf_long": {
-          "xgb": 0.0,
-          "catboost": 1.0
+          "xgb": 0.4,
+          "catboost": 0.6
         },
         "turf_mile": {
-          "xgb": 0.0,
-          "catboost": 1.0
+          "xgb": 0.4,
+          "catboost": 0.6
         }
       }
     },

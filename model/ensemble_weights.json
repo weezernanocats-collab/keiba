@@ -1,26 +1,26 @@
 {
-  "xgb": 0.0,
-  "catboost": 1.0,
+  "xgb": 0.4,
+  "catboost": 0.6,
   "per_category": {
     "turf_sprint": {
-      "xgb": 0.0,
-      "catboost": 1.0
+      "xgb": 0.4,
+      "catboost": 0.6
     },
     "dirt_short": {
-      "xgb": 0.0,
-      "catboost": 1.0
+      "xgb": 0.4,
+      "catboost": 0.6
     },
     "dirt_long": {
-      "xgb": 0.0,
-      "catboost": 1.0
+      "xgb": 0.4,
+      "catboost": 0.6
     },
     "turf_long": {
-      "xgb": 0.0,
-      "catboost": 1.0
+      "xgb": 0.4,
+      "catboost": 0.6
     },
     "turf_mile": {
-      "xgb": 0.0,
-      "catboost": 1.0
+      "xgb": 0.4,
+      "catboost": 0.6
     }
   }
 }
